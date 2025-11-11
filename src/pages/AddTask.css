@@ -1,0 +1,18 @@
+.add-task-container {
+  max-width: 600px;
+  margin: 2rem auto;
+}
+
+.button-group {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.error-note {
+  display: block;
+  margin-top: 0.5rem;
+  margin-left: 1rem;
+  font-size: 0.875rem;
+}
